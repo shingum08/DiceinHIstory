@@ -16,13 +16,13 @@
 ## 그림
 위인마다 카드용 **전신 일러스트**와 게임 판 위의 **SD 말**이 있습니다. 고증을 존중하고, 실존 인물을 희화화하지 않습니다.
 
-![출시 위인 일러스트 작업](images/launch23_v5_sheet.jpg)
+![위인 일러스트](images/generals.jpg)
 
 | 전투 굴림 | 컷인 |
 | --- | --- |
 | ![전투](images/battle_roll_v1_frames.jpg) | ![컷인](images/battle_cutin_v1_frames.jpg) |
 
-![윷판 맵](images/maps_v2_sheet.png)
+![윷판 맵](images/maps.png)
 
 ## 만드는 방법
 - 그림: 로컬 PC의 ComfyUI로 생성한 뒤 손질합니다. 상업적 이용이 가능한 라이선스의 모델만 쓰고, 다른 작품의 그림·캐릭터를 참고 이미지로 쓰지 않습니다.
