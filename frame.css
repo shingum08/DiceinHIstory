@@ -66,3 +66,8 @@ button:focus-visible,.ov:focus-visible{outline:2px solid var(--gd);outline-offse
 .ft{padding:10px 20px calc(18px + var(--sb));display:grid;gap:10px}.ft>.btn{width:100%;margin:0}.end .g-two{margin:0;gap:12px}.end .g-two .btn{width:100%;margin:0}
 @media(max-height:700px){.hm-hero{bottom:calc(206px + var(--sb))}.hm-hero h2{font-size:44px}.hm-dots{bottom:calc(164px + var(--sb))}.hm-go{height:78px;bottom:calc(80px + var(--sb))}#app .hm-go b{font-size:38px;top:-6px}.hm-go small{bottom:6px}.hm-side{gap:0}.fin-m{height:84px}.fin-m img{width:80px;height:80px}.fin h1{font-size:68px}.row{padding:6px 0;min-height:40px}}
 @media(prefers-reduced-motion:reduce){#load *,.row,.ov *{animation-duration:.01s!important;animation-iteration-count:1!important;transition-duration:.01s!important}}
+
+.pk.duo{grid-template-columns:1fr 1fr;margin-bottom:10px}.duo-n{margin:-2px 0 10px;font-size:14px;line-height:1.45;color:var(--sumi2)}
+.fin.duo .fin-m{height:92px}.fin.duo .fin-m img{width:92px;height:92px}.fin.duo h1{font-size:min(80px,19vw);margin-top:8px;white-space:nowrap}
+@media(max-height:700px){.fin.duo .fin-m{height:62px}.fin.duo .fin-m img{width:64px;height:64px}.fin.duo h1{font-size:56px}}
+@media(prefers-reduced-motion:no-preference){.fin.won .fin-m img{animation:joy .5s ease-out 2 .3s}@keyframes joy{40%{transform:translateY(-12px)}}}
