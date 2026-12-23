@@ -2,7 +2,7 @@
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
 :root{--ink:#2c1d14;--gold:#d9b35c;--lac:#5b1a17;--hanji:#efe3c8;--pap:url(assets/demo/hanji.webp)}
 html,body{margin:0;height:100%;overflow:hidden;background:#1d1512;color:var(--ink);font:16px/1.45 "Gowun Batang",serif;word-break:keep-all}
-#gl{position:fixed;inset:0;width:100%;height:100%;touch-action:none;display:none}.playing #gl{display:block}
+#gl{position:fixed;inset:0;width:100%;height:100%;touch-action:none;display:none}:is(.playing,.dueling) #gl{display:block}.dueling :is(#app,.er-run){visibility:hidden}
 #app{position:fixed;inset:0}#app.play{pointer-events:none}#app.play button,#app.play .end{pointer-events:auto}
 h1,.t-logo,.b-title,.c-name,.b-score,.b-tag,.b-vs,.cut-txt b,.toast,.b-cause{font-family:"East Sea Dokdo","Gowun Batang",serif;font-weight:400}
 button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
