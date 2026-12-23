@@ -98,3 +98,4 @@ button.now{display:block;width:100%;padding:0;text-align:left;font-family:inheri
 .ev-ask.free .ev-go{background:linear-gradient(#c8322b,#8d211b)}.ps.free .ps-in:after{display:none}.ev-go small{display:block;font-size:14px;color:#ffe9cf}
 .dl-ok{display:block;margin:16px auto 0;min-width:200px;min-height:56px;font-size:24px}.dl-c{cursor:pointer}.dl-t b{display:block;font-weight:400;color:#ffcf5c;font-size:13.5px}
 @media(max-height:620px){.rs-d svg{width:84px}.rs strong{font-size:46px}}
+.by-p{margin:4px 0 0;text-align:center;font-size:16.5px;line-height:1.45;word-break:keep-all}.by-p b{color:#a3261d;font-weight:400}.by-ask .ev-no small{color:#dff0e6}
