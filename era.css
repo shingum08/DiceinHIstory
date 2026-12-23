@@ -48,3 +48,4 @@
 
 .ft.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.er-au{min-width:52px;min-height:44px;margin-left:8px;border:1.5px solid var(--seal);border-radius:9px;background:none;color:var(--seal);font:inherit;font-size:16px}
 .er-hud:has(.er-au) .er-fl{display:grid;grid-template-columns:repeat(3,auto);justify-items:center;gap:2px 0}.er-hud:has(.er-au) .er-fl span{grid-column:1/4;margin:0;line-height:1.2}.er-hud:has(.er-au) small,.er-hud:has(.er-au) .er-n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.er-who .up .boss-p{width:min(172px,22.5vh);animation:er-foe .45s cubic-bezier(.2,1.2,.4,1)}

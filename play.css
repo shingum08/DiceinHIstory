@@ -106,3 +106,5 @@ button.now{display:block;width:100%;padding:0;text-align:left;font-family:inheri
 .au-s{z-index:76!important}body:has(.tm2) .au-band{margin-top:20px}body:has(.er-run) .au-band{top:calc(max(8px,env(safe-area-inset-top)) + 58px);padding:3px 10px 4px}body:has(.er-run) .au-band :is(b,span){display:none}body:has(.er-run) .au-band i{display:block}
 
 body:is(:has(.battle),:has(.er-who)) .au-band{top:max(8px,env(safe-area-inset-top));left:8px;right:auto;margin:0;padding:3px 10px 4px}body:is(:has(.battle),:has(.er-who)) .au-band :is(b,span){display:none}body:is(:has(.battle),:has(.er-who)) .au-band i{display:block}
+.boss-p{display:block;flex:none;width:126px;aspect-ratio:3/4;border-radius:12px;border:2px solid #c99a4e;background-repeat:no-repeat;box-shadow:0 6px 16px #000a}
+@media(max-width:380px){.cpk .pk-q{font-size:14.5px;letter-spacing:-.02em;white-space:nowrap}}@media(max-height:760px){.cpk:not(.tm-pop){place-items:start center;padding-top:max(12px,calc(50vh - 296px))}.cpk .pk-l{margin-top:10px}.cpk .pk-q{margin:4px 0 0}}
