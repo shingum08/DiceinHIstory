@@ -17,3 +17,6 @@ shingum08은 이 게임을 만드는 사람입니다. 곡의 저작권은 © shi
 주사위, 발걸음, 칼, 화살, 종이, 단추 소리는 **Kenney** (kenney.nl)의 Impact Sounds, Casino Audio, RPG Audio, Interface Sounds를 자르고 크기를 맞춘 것입니다. 라이선스는 CC0 1.0입니다.
 
 북, 징, 종, 바람, 전투 주사위 도는 소리는 게임 코드로 직접 만들었습니다.
+
+## 글꼴
+전투 숫자와 승패 글자는 **Black Han Sans** (Zess Type)의 글자 모양을 입체로 만든 것입니다. 라이선스는 SIL Open Font License 1.1이고, 전문은 시제품의 `assets/demo/font/battle_OFL.txt`에 있습니다.
