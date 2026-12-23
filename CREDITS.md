@@ -8,7 +8,7 @@
 | battle1_hwimori, battle2_jajinmori (강화판 포함) | shingum08 | 국립국악원, 공공누리 제1유형 |
 | solemn1_daepiri (강화판 포함), samul_byeoldalgeori | shingum08 | 국립국악원, 공공누리 제1유형 |
 | lyric_gayageum_gutgeori (강화판 포함) | shingum08 | 국립국악원, 공공누리 제1유형 |
-| victory1, victory2 (강화판 포함), victory_samul_short, victory_samul_feast | shingum08 | 국립국악원, 공공누리 제1유형 |
+| victory1, victory2 (강화판 포함), victory_samul_short, victory_samul_feast, legend_short | shingum08 | 국립국악원, 공공누리 제1유형 |
 | village1, village2, cards1, cards2 | shingum08 | GeneralUser GS 2.0.3, S. Christian Collins |
 
 shingum08은 이 게임을 만드는 사람입니다. 곡의 저작권은 © shingum08에게 있습니다. village·cards 곡은 FluidSynth로 소리를 냈습니다.
