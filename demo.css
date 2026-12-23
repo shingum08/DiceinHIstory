@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=East+Sea+Dokdo&family=Gowun+Batang:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=East+Sea+Dokdo&family=Gowun+Batang:wght@400;700&display=swap');
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
 :root{--ink:#2c1d14;--gold:#d9b35c;--lac:#5b1a17;--hanji:#efe3c8;--pap:url(assets/demo/hanji.webp)}
 html,body{margin:0;height:100%;overflow:hidden;background:#1d1512;color:var(--ink);font:16px/1.45 "Gowun Batang",serif;word-break:keep-all}

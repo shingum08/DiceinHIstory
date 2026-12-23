@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=East+Sea+Dokdo&family=Gowun+Batang:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=East+Sea+Dokdo&family=Gowun+Batang:wght@400;700&display=swap');
 
 .roll{touch-action:none}.roll.held{transform:scale(.94)}.roll.ready.held{animation:none}
 .hud .quit,.hud .mute{transition:opacity .12s}.hud.aiming .quit,.hud.aiming .mute{opacity:0;pointer-events:none!important}
