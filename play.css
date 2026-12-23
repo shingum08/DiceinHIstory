@@ -56,3 +56,4 @@ button.chip{position:relative}.chip em.top{position:absolute;left:0;top:0;z-inde
 .hud .quit,.hud .mute{bottom:auto!important;top:calc(max(8px,env(safe-area-inset-top)) + 64px)}.hud .mute{left:auto!important;right:8px}.hud .quit{left:8px!important}
 .ps .ps-x{display:block;margin:10px auto 0}
 .b-plates:has(:nth-child(3)){display:grid;grid-template-columns:auto auto;justify-content:center;gap:2px 3px}.b-plates:has(:nth-child(3)) .b-plate{font-size:12px;padding-left:4px;padding-right:4px}
+.now .pn{font-weight:400;color:#8a1f18;font-size:17px}
