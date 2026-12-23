@@ -45,3 +45,6 @@
 @media(prefers-reduced-motion:reduce){.er-mist{animation:none}}
 .er-go{display:flex;align-items:center;justify-content:center;gap:16px}.er-go strong{font:700 42px/1.1 "Gowun Batang",serif;color:#a3261d}.er-go span:not(.er-fd){font-size:20px;color:var(--ink)}
 .er-ct{position:absolute;left:0;bottom:92px;z-index:9;transform:translateX(-50%);min-width:40px;padding:2px 8px 4px;border-radius:20px;background:#23150e;border:2px solid #ffcf5c;color:#fff6df;font:700 24px/1.1 "Gowun Batang",serif;text-align:center}
+
+.ft.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.er-au{min-width:52px;min-height:44px;margin-left:8px;border:1.5px solid var(--seal);border-radius:9px;background:none;color:var(--seal);font:inherit;font-size:16px}
+.er-hud:has(.er-au) .er-fl{display:grid;grid-template-columns:repeat(3,auto);justify-items:center;gap:2px 0}.er-hud:has(.er-au) .er-fl span{grid-column:1/4;margin:0;line-height:1.2}.er-hud:has(.er-au) small,.er-hud:has(.er-au) .er-n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
