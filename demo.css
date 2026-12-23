@@ -69,3 +69,9 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 .chip .tks{position:absolute;left:2px;bottom:1px;z-index:4;padding:1px 4px 1px 2px;border-radius:5px;background:#f7eed8e8;display:flex;align-items:center;gap:1px;font-size:12px;line-height:1;color:#5b3a18;text-decoration:none}.chip .tks svg{width:10px;height:13px}
 .set-t{display:flex;align-items:center;gap:8px}.set-t span{flex:1}.set-t button{min-height:44px;padding:4px 12px;font:inherit;color:#5b3a18;background:#f7eed8;border:2px solid #b9935a;border-radius:9px}.set-t button.on{color:#fff6dc;background:#8d2b24;border-color:#5b1613}
 @media(prefers-reduced-motion:reduce){.b-title,.b-say.in,.b-push,.b-plate,.ev-ask,.b-get{animation:none}}
+
+.dk{position:fixed;inset:0;z-index:95;background:#0c0906e8;display:grid;place-items:center;padding:18px}.dk>div{width:100%;max-width:350px;padding:22px 18px 18px;text-align:center;background:#1c120c;border:2px solid #d9b35c;border-radius:16px;color:#fff3dc}.dk p{margin:0 0 16px;font-size:21px;line-height:1.45}
+.dk-b{display:grid;place-items:center;width:100%;min-height:54px;margin-top:10px;border-radius:12px;border:2px solid #d9b35c;background:#5b1613;color:#fff3dc;font-size:19px;text-decoration:none}.dk-b.no{background:#2d1d13}
+.flat{--pap:none}
+.flat .cd.no{background:#e9dfc6}.flat .er-nd span{text-shadow:none}.flat .er-en :is(.b1,.b2){opacity:.5}
+.flat .hp-x text{paint-order:stroke;stroke:#fff6df;stroke-width:5px;stroke-linejoin:round}
