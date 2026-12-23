@@ -30,4 +30,6 @@
 - 개발: Claude와 Claude Code가 함께 만들고 있습니다.
 
 ## 저작권
+소리의 출처는 [CREDITS.md](CREDITS.md)에 있습니다. 
+
 이 저장소의 그림·코드·문서는 © shingum08, All rights reserved. 「주사위의 잔영」의 상표·그림·데이터는 사용하지 않습니다.
