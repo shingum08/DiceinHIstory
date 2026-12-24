@@ -71,3 +71,6 @@ button:focus-visible,.ov:focus-visible{outline:2px solid var(--gd);outline-offse
 .fin.duo .fin-m{height:92px}.fin.duo .fin-m img{width:92px;height:92px}.fin.duo h1{font-size:min(80px,19vw);margin-top:8px;white-space:nowrap}
 @media(max-height:700px){.fin.duo .fin-m{height:62px}.fin.duo .fin-m img{width:64px;height:64px}.fin.duo h1{font-size:56px}}
 @media(prefers-reduced-motion:no-preference){.fin.won .fin-m img{animation:joy .5s ease-out 2 .3s}@keyframes joy{40%{transform:translateY(-12px)}}}
+
+
+.hm-side:before{content:"";position:absolute;inset:-14px -10px -14px -22px;background:radial-gradient(ellipse at 70% 50%,#0a0b10c0,#0a0b1000 70%);z-index:-1;pointer-events:none}.hm-side{isolation:isolate}
