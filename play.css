@@ -116,3 +116,6 @@ body:is(:has(.battle),:has(.er-who)) .au-band{top:max(8px,env(safe-area-inset-to
 .u-card{position:absolute;z-index:7;left:0;top:0;pointer-events:none}.u-card canvas{display:block;border-radius:9px;box-shadow:0 10px 24px #000b}.u-card canvas+canvas{position:absolute;left:0;top:0}
 @media(max-height:700px){.u-name{bottom:calc(max(16px,env(safe-area-inset-bottom)) + 14px)}.u-name b{font-size:52px}.u-name i{font-size:15px}.u-gain b{font-size:58px}.u-gain span{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.u-name{animation:none}}
+
+
+.jeon.dt{left:5%;top:auto;bottom:5%;width:32%;transform:none}
