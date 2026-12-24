@@ -75,3 +75,6 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 .flat{--pap:none}
 .flat .cd.no{background:#e9dfc6}.flat .er-nd span{text-shadow:none}.flat .er-en :is(.b1,.b2){opacity:.5}
 .flat .hp-x text{paint-order:stroke;stroke:#fff6df;stroke-width:5px;stroke-linejoin:round}
+
+.b-must{position:absolute;bottom:calc(max(10px,env(safe-area-inset-bottom)) + 14px);left:50%;transform:translateX(-50%);z-index:6;white-space:nowrap;font-size:13px;padding:4px 12px;border-radius:99px;background:rgba(20,14,10,.78);color:#f3e6cc;border:1px solid rgba(240,200,120,.5);pointer-events:none}
+.b-must b{color:#ffd27a;font-weight:700}
