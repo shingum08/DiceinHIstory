@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=East+Sea+Dokdo&family=Gowun+Batang:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=East+Sea+Dokdo&family=Gowun+Batang:wght@400;700&family=Hahmlet&family=Nanum+Brush+Script&family=Nanum+Pen+Script&family=Song+Myung&family=Yeon+Sung&display=swap');
 :root{--nav:74px;--sb:env(safe-area-inset-bottom);--st:env(safe-area-inset-top)}
 #app.sg{max-width:560px;margin:0 auto;overflow:hidden;background:#1d1512;color:#fbeecb}
 .sg h1,.s-sheet h2,.s-name,.seat b,.mp b,.sg h2{font-family:"East Sea Dokdo","Gowun Batang",serif;font-weight:400;margin:0}
