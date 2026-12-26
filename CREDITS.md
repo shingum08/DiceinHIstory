@@ -35,3 +35,7 @@ shingum08은 이 게임을 만드는 사람입니다. 곡의 저작권은 © shi
 
 ## 글꼴
 전투 숫자와 승패 글자는 **Black Han Sans** (Zess Type)의 글자 모양을 입체로 만든 것입니다. 라이선스는 SIL Open Font License 1.1이고, 전문은 시제품의 `assets/demo/font/battle_OFL.txt`에 있습니다.
+
+위인의 이름과 연대기의 큰 글, 제목은 **덕온공주체**로 썼습니다. 국립한글박물관이 『자경전기』의 글씨를 바탕으로 만든 글꼴이고, 저작권은 문화체육관광부 국립한글박물관과 ㈜윤디자인그룹에 있습니다(공공누리 제3유형). 획은 고치지 않았습니다. 받은 곳: [한글꼴큰사전](https://hanfont.hangeul.go.kr/relaxfont/font/deokon.do)
+
+단추와 큰 숫자, 싸움 속의 큰 글씨도 **Black Han Sans**입니다. 읽는 글은 **고운바탕**(Gowun Batang), 그 밖의 제목은 **송명**(Song Myung), **함렛**(Hahmlet)이고 모두 SIL Open Font License 1.1입니다.
