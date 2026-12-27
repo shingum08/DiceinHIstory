@@ -92,3 +92,5 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;heigh
 .fd-boss{top:27%}
 .b-title.chain:has(+.b-cause){right:calc(50% + 4px);left:0;text-align:right}.b-title.chain+.b-cause{left:calc(50% + 10px);text-align:left;top:calc(max(8px,env(safe-area-inset-top)) + 9px)}
 @media(prefers-reduced-motion:reduce){.btn,button{transition:none!important}}
+
+.tu-s{background:#f6ecd6 url(assets/demo/hanji.webp) center/cover}
