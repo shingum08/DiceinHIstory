@@ -139,6 +139,6 @@ body:is(:has(.battle),:has(.er-who)) .au-band{top:max(8px,env(safe-area-inset-to
 
 .hud.cpick>*,.hud.cpick>* *{pointer-events:none!important}.hud.cpick .av{opacity:.22;transition:opacity .2s}
 
-.s-out{z-index:96}.s-out .so-b{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.s-out .so-b .btn{width:100%;margin:0!important;min-height:52px}.s-out .sh-b p{word-break:keep-all}
+.s-out{z-index:9500}.s-out .so-b{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.s-out .so-b .btn{width:100%;margin:0!important;min-height:52px}.s-out .sh-b p{word-break:keep-all}
 
 @media(max-height:560px){.fd-c{padding:clamp(6px,2.500vh,14px) 14px}.fd-c small{font-size:15px}.fd-c h1{margin:0 0 2px;font-size:min(19vw,17vh)}.fd-c p{margin:0 0 4px;font-size:clamp(16px,5.400vh,25px);line-height:1.2}.fd-m span{width:auto}.fd-m{gap:26px}.fd-m .sdi{display:block;margin:auto;width:auto;height:27vh}.fd-m b{font-size:15px;line-height:1.2}.fd-c em{margin-top:2px;font-size:15px;line-height:1.25}}
