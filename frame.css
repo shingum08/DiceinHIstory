@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Batang:wght@400;700&family=Hahmlet&family=Song+Myung&display=swap');
 
 :root{--nav:68px;--ink0:#0c0d11;--paper:#e9dfc9;--sumi:#231d18;--sumi2:#5d5145;--seal:#a42e1e;--gd:#dcb86e;--cream:#f3ead8;--mute:#b9af9d;--bar:56px}
 body{background:var(--ink0)}#app.sg,.ov,#load{font-family:"Gowun Batang","Apple SD Gothic Neo",serif;font-weight:400}#app.sg b,.ov b,.s-sheet b{font-weight:700}

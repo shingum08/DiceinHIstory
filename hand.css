@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Batang:wght@400;700&family=Hahmlet&family=Song+Myung&display=swap');
 
 :root{--han:"Black Han Sans","Gowun Batang",sans-serif;
 --wd:linear-gradient(155deg,#ffffff2b,#fff0 36%,#0000 64%,#0006),var(--wood) 0 0/240px #3a140d;--rd:linear-gradient(155deg,#ffffff4d,#fff0 34%,#0000 62%,#0005),linear-gradient(#b5351fd9,#7d170ed9),var(--wood) 0 0/260px #8a2114;--gd3:linear-gradient(155deg,#ffefbc,#dba94e 50%,#a87326);
