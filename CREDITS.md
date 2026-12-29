@@ -36,7 +36,7 @@ shingum08은 이 게임을 만드는 사람입니다. 곡의 저작권은 © shi
 | drum, bigdrum, gong, t5 | 북, 큰북, 징, 맑은 종 |
 | door | 대문이 울림 |
 | ink_ 로 시작하는 열네 개 | 위인마다 다른 필살기의 먹 그림 소리 |
-| ult_C03, ult_C05, ult_C07, ult_C10, ult_C13, ult_C14, ult_C19, ult_C20, ult_C21, ult_C25, ult_C26 | 필살기에서 그림이 움직일 때(위의 효과음을 겹쳐 만듦) |
+| ult_C03, ult_C05, ult_C07, ult_C10, ult_C13, ult_C14, ult_C19, ult_C20, ult_C21, ult_C25, ult_C26, ult_C32 | 필살기에서 그림이 움직일 때(위의 효과음을 겹쳐 만듦) |
 | 파일 없이 나는 소리 | 전투 주사위 도는 소리, 말발굽, 바람, 활시위 |
 
 ## 목소리
