@@ -175,3 +175,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;heigh
 .dt3 .dt-art{height:min(43vh,380px)!important;aspect-ratio:auto!important;margin-bottom:16px!important}.dt3 .dt-lv>.lv-p{padding-top:14px}.dt3 .lv-t{margin:0 10px;border-bottom:3px solid #1a0d08}.dt3 .lv-t button{min-height:44px}.dt3 .dt-lv .dt-pap{margin-top:6px}.dt3 .dt-lv>.lv-p>.btn{width:100%}
 .sg:not(.pg-era):not(.pg-prep):not(.pg-home)>.s-body{animation:pgi .24s ease-out}@keyframes pgi{from{opacity:0;transform:translateY(9px)}}@media(prefers-reduced-motion:reduce){.sg>.s-body{animation:none}}
 @media(max-height:700px){.dt3 .dt-art{height:32vh!important}}
+
+
+.hm-side .dot.new{min-width:0;padding:0 6px;height:19px;font:900 12px/19px var(--han);letter-spacing:.05em;right:0;top:-5px;transform:rotate(-7deg)}.hm-side .dot.new.late{top:-13px;height:26px;padding:0 9px;font-size:17px;line-height:26px}
+.s-sheet.odds:not(.dt):not(.hero3):not(.rolled) .sh-b{border-image-source:url(assets/paper/slip_pale.webp)!important}.odds .od-w2 :is(p,li,small){color:#2a180c}
