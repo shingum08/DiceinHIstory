@@ -179,3 +179,8 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;heigh
 
 .hm-side .dot.new{min-width:0;padding:0 6px;height:19px;font:900 12px/19px var(--han);letter-spacing:.05em;right:0;top:-5px;transform:rotate(-7deg)}.hm-side .dot.new.late{top:-13px;height:26px;padding:0 9px;font-size:17px;line-height:26px}
 .s-sheet.odds:not(.dt):not(.hero3):not(.rolled) .sh-b{border-image-source:url(assets/paper/slip_pale.webp)!important}.odds .od-w2 :is(p,li,small){color:#2a180c}
+
+
+.dt3 .dt-art{position:sticky!important;top:0;z-index:3}.dt-act{position:absolute;right:4px;top:8px;z-index:4;display:grid;gap:2px}.dt-act button{appearance:none;border:0;background:none;padding:2px 4px;min-width:62px;min-height:64px;color:#fff1cf;font:700 14px/1.15 "Gowun Batang",serif;text-shadow:0 1px 3px #000,0 0 8px #000;text-align:center;cursor:pointer}.dt-act img{display:block;width:46px;height:44px;margin:0 auto;object-fit:contain;filter:drop-shadow(0 3px 4px #000c)}.dt-act button:active img{transform:scale(1.1)}.dt-act button:disabled{opacity:.6}
+.dt3 .p-pr .pr{display:flex;align-items:center;gap:10px;min-height:64px}.dt3 .p-pr .pr img{width:60px;height:60px}.dt3 .p-pr .pr b{padding:0!important;background:none!important;border:0!important;box-shadow:none!important;font:400 27px/1.1 "Song Myung",serif!important;color:#8c2a1c!important}
+@media(max-height:700px){.dt-act{top:4px;gap:0}.dt-act button{min-height:52px;padding:1px 2px;font-size:13px}.dt-act img{width:36px;height:32px}}
