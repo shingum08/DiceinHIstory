@@ -72,8 +72,15 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 .dk{position:fixed;inset:0;z-index:95;background:#0c0906e8;display:grid;place-items:center;padding:18px}.dk>div{width:100%;max-width:350px;padding:22px 18px 18px;text-align:center;background:#1c120c;border:2px solid #d9b35c;border-radius:16px;color:#fff3dc}.dk p{margin:0 0 16px;font-size:21px;line-height:1.45}
 .dk-b{display:grid;place-items:center;width:100%;min-height:54px;margin-top:10px;border-radius:12px;border:2px solid #d9b35c;background:#5b1613;color:#fff3dc;font-size:19px;text-decoration:none}.dk-b.no{background:#2d1d13}
 .flat{--pap:none}
-.flat .cd.no{background:#e9dfc6}.flat .er-nd span{text-shadow:none}.flat .er-en :is(.b1,.b2){opacity:.5}
+.flat .cd.no{background:#e9dfc6}.flat .er-en :is(.b1,.b2){opacity:.5}
 .flat .hp-x text{paint-order:stroke;stroke:#fff6df;stroke-width:5px;stroke-linejoin:round}
 
 .b-must{position:absolute;bottom:calc(max(10px,env(safe-area-inset-bottom)) + 14px);left:50%;transform:translateX(-50%);z-index:6;white-space:nowrap;font-size:13px;padding:4px 12px;border-radius:99px;background:rgba(20,14,10,.78);color:#f3e6cc;border:1px solid rgba(240,200,120,.5);pointer-events:none}
 .b-must b{color:#ffd27a;font-weight:700}
+
+.dueling .dusk9{display:none}
+
+.ilw{position:fixed;inset:0;z-index:40;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;pointer-events:none;transition:opacity .5s}.ilw.out,.ilw-dim.out{opacity:0}
+.ilw b{font:400 min(11.5vw,54px)/1.15 "Song Myung",serif;color:#fbf0d2;text-shadow:0 2px 12px #000c;clip-path:inset(-20% 100% -20% 0);animation:ilw .95s calc(var(--i)*1s + .1s) cubic-bezier(.4,.1,.5,1) forwards}@keyframes ilw{to{clip-path:inset(-20% -4% -20% 0)}}
+.ilw i{font:400 15px/1.3 "Gowun Batang",serif;color:#e6d6ae;margin-top:12px;opacity:0;animation:ilw2 .8s 3.2s forwards}@keyframes ilw2{to{opacity:1}}
+.ilw-dim{position:fixed;inset:0;z-index:39;pointer-events:none;background:radial-gradient(90% 34% at 50% 50%,#0a1020b0,#0a102018);animation:ilw2 .8s both;transition:opacity .5s}
