@@ -81,4 +81,5 @@
 .gate.all .gt-call{opacity:0!important}
 
 .g-lone{margin:10px 0 0;font-size:14px;color:#e9dcc0;opacity:.85;word-break:keep-all}.skp{position:relative;z-index:2;text-align:center}.skp p{line-height:1.7}.btn small{display:block;font-size:13px;opacity:.8}
+@media(min-height:701px){.pg-draw:has(.g-sum) .s-top h1{visibility:hidden}.pg-draw .g-sum{padding-top:calc(var(--bar) + var(--st) + 4px)}}
 @media(max-height:700px){.pg-draw:has(.g-sum) .s-top{visibility:hidden}}
