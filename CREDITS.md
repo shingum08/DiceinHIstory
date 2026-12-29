@@ -10,11 +10,11 @@
 | lyric_gayageum_gutgeori (강화판 포함) | shingum08 | 국립국악원, 공공누리 제1유형 |
 | victory1, victory2 (강화판 포함), victory_samul_short, victory_samul_feast, legend_short, legend_long | shingum08 | 국립국악원, 공공누리 제1유형 |
 | solemn2_ajaeng (강화판 포함), samul_perc_loop (문 앞의 곡) | shingum08 | 국립국악원, 공공누리 제1유형 |
-| village1, village2, cards1, cards2 | shingum08 | GeneralUser GS 2.0.3, S. Christian Collins |
+| sad_ajaeng, warm_saenghwang, tense_piri, cute_yanggeum, last_hwimori, grand_saenghwang, shop_yanggeum, cards_duet | shingum08 | 국악기는 국립국악원, 공공누리 제1유형. 하프·현악·호른은 VSCO 2 CE와 VCSL(Versilian Studios, CC0 1.0), GeneralUser GS 2.0.3(S. Christian Collins) |
 | legend_short_C05, C07, C14, C20, C21 (전설 다섯의 싸움 컷신, 몇 초짜리) | 이 게임의 코드로 짓고 합성함 | 녹음이나 음원 묶음을 쓰지 않음 |
 | legend_C05, C07, C14, C20, C21과 legend_fx_C14, C21 (전설 다섯의 만남 장면) | 이 게임의 코드로 짓고 합성함 | 녹음이나 음원 묶음을 쓰지 않음 |
 
-shingum08은 이 게임을 만드는 사람입니다. 곡의 저작권은 © shingum08에게 있습니다. village·cards 곡은 FluidSynth로 소리를 냈습니다.
+shingum08은 이 게임을 만드는 사람입니다. 곡의 저작권은 © shingum08에게 있습니다.
 
 ## 효과음
 **Kenney** (kenney.nl)의 Impact Sounds, Casino Audio, RPG Audio를 자르고 크기를 맞춘 것입니다. 라이선스는 CC0 1.0입니다.
