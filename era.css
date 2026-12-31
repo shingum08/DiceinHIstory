@@ -70,3 +70,5 @@
 
 .er-men button.weak{box-shadow:0 0 0 2px #f2c14a,0 0 14px #f2c14a88}.er-weak{position:absolute;top:4px;left:50%;transform:translateX(-50%);z-index:2;white-space:nowrap;font-style:normal;font-size:12px;font-weight:700;padding:2px 7px;border-radius:9px;background:#f2c14a;color:#2c1d14}.er-weakgo{display:block;width:100%;margin-top:10px}
 
+
+.er-tw{flex:1 0 100%;margin:0!important;text-align:center;font-size:14.5px;line-height:1.35;word-break:keep-all}.er-tw b{color:#b3261a}
