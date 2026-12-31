@@ -157,3 +157,5 @@ body:not(:has(.battle)):not(:has(.er-who)):not(:has(.er-run)) .au-band{top:max(4
 body:has(.battle) .au-band.au-band{top:auto;bottom:max(8px,env(safe-area-inset-bottom));left:0;right:0;margin:0 auto}
 body:has(.battle :is(.b-push,.u-src,.u-name)) .au-band.au-band{opacity:0}
 }
+
+.hm92{position:absolute;z-index:8;left:40%;right:20px;bottom:calc(max(10px,env(safe-area-inset-bottom)) + 2px);display:none;grid-template-columns:1fr 1fr;gap:4px 6px}.hud.mate92 .hm92{display:grid}.hud.mate92 .panel .roll,.hud.mate92 .panel .zoom{visibility:hidden}.hud.hide .hm92{display:none!important}.hm92 button{min-height:40px;border:0;padding:1px 3px 3px;background:#fffbf0;box-shadow:0 0 0 2px #1a0d08,2px 3px 0 #0005;border-radius:22px;color:#1d120b;font:700 16px/1.15 "Gowun Batang",serif;word-break:keep-all}.hm92.rest button{opacity:.5}
