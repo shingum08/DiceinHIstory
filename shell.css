@@ -3,7 +3,7 @@
 .sg h1,.s-sheet h2,.s-name,.seat b,.mp b,.sg h2{font-family:"Song Myung","Gowun Batang",serif;font-weight:400;margin:0}
 .s-body{position:absolute;inset:calc(54px + var(--st)) 0 calc(var(--nav) + var(--sb));overflow-y:auto;overflow-x:hidden;background:var(--pap) #efe3c8;color:var(--ink);scrollbar-width:none}
 .g-two>.btn:only-child{grid-column:1/-1}.g-two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.btn small{display:flex;align-items:center;justify-content:center;gap:4px;font-size:14px;color:#ffe08a}.btn small svg{width:17px;height:17px}.btn.sm svg{width:20px;height:20px;vertical-align:-4px;margin-right:4px}
-.s-note{position:fixed;z-index:90;left:50%;bottom:calc(var(--nav) + 22px + var(--sb));transform:translateX(-50%);background:#1c0a08f2;border:1.5px solid var(--gold);color:#fbeecb;border-radius:10px;padding:9px 16px;text-align:center;width:max-content;max-width:calc(100vw - 32px);animation:fi .2s}
+.s-note{position:fixed;z-index:90;left:50%;bottom:calc(var(--nav) + 22px + var(--sb));transform:translateX(-50%);background:#1c0a08f2;border:1.5px solid var(--gold);color:#fbeecb;border-radius:10px;padding:9px 16px;text-align:center;width:max-content;max-width:calc(100vw - 32px);animation:fi .2s;pointer-events:none}body:has(#app.pg-draw)>.s-note{bottom:calc(12px + var(--sb))}
 
 .s-card{position:relative;display:block;text-align:left;aspect-ratio:3/4.3;border-radius:9px;overflow:hidden;background:#241812;color:#fff6df;box-shadow:0 3px 7px #0006;width:100%}
 .s-art{position:absolute;inset:0;overflow:hidden;border-radius:inherit}.s-art i{position:absolute;inset:0;background-size:cover;background-position:50% 0}
@@ -61,3 +61,5 @@
 @media(orientation:landscape) and (min-width:560px) and (max-height:480px) and (pointer:coarse){#lay{display:grid}}
 
 .ks-t{display:block;width:100%;box-sizing:border-box;margin:8px 0 0;padding:10px 12px;border:1.5px solid #6b4a2b88;border-radius:6px;background:#fffaf0aa;color:#2a1b10;font:16px/1.4 ui-monospace,Consolas,monospace;resize:none;word-break:break-all}.ks-m{min-height:1.4em}
+
+.btn.learn small{font:400 14px/1.3 "Gowun Batang","Gowun Batang",serif;letter-spacing:0;color:inherit}
