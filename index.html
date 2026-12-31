@@ -30,14 +30,16 @@
   function reload() { location.reload(); }
   function copy(b, i) {
     var u = location.href.split('#')[0];
-    function good() { b.textContent = '복사했어요'; setTimeout(function () { b.textContent = '주소 복사'; }, 2500); }
+    var said = false;
+    function good() { said = true; b.textContent = '복사했어요'; setTimeout(function () { b.textContent = '주소 복사'; }, 2500); }
     function old() {
+      if (said) return; said = true;
       var t = d.getElementById('boot-u'), ok = false;
       if (!t) { t = d.createElement('input'); t.id = 'boot-u'; t.readOnly = true; t.value = u; t.setAttribute('aria-label', '이 게임의 주소'); t.style.cssText = 'display:block;box-sizing:border-box;width:100%;margin-top:18px;padding:12px;font-size:16px;color:#f3e6cc;background:#1d1c20;border:1px solid #6b5d47;border-radius:8px'; i.appendChild(t); }
       t.focus(); t.select(); try { t.setSelectionRange(0, u.length); ok = d.execCommand('copy'); } catch (e) { ok = false; }
       if (ok) good(); else b.textContent = '아래 주소를 길게 눌러 복사해 주세요';
     }
-    try { navigator.clipboard.writeText(u).then(good, old); } catch (e) { old(); }
+    try { setTimeout(old, 1000); navigator.clipboard.writeText(u).then(function () { if (!said) good(); }, old); } catch (e) { old(); }
   }
   var B = window.__boot = {
      code: function () { code = true; },
@@ -80,6 +82,6 @@
 <div id="lay" role="status"><p><b>폰을 세로로 세워 주세요</b>하던 것은 그대로 있어요</p></div>
 <section id="load" role="button" tabindex="0" aria-label="불러오는 중"><div class="stage"><div class="shadow"></div><div class="die"><div class="f one"><i></i></div><div class="f n2"><i></i><i></i></div><div class="f n3"><i></i><i></i><i></i></div><div class="f n4"><i></i><i></i><i></i><i></i></div><div class="f n5"><i></i><i></i><i></i><i></i><i></i></div><div class="f n6"><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div><h1 class="logo">역사속의 주사위</h1><div class="st-tap">눌러서 시작해요</div><p class="tip"></p></section>
 <script>(function(){var f=document.querySelectorAll("#load .f"),n=1;if(!f.length)return;f[0].className+=" lit";var t=setInterval(function(){if(n<5)f[n++].className+=" lit"},240);window.__lit=function(){clearInterval(t);return n};window.__lit.at=performance.now();function g(){var l=["assets/frame/stroke.webp","assets/demo/hanji.webp"],k=/[?&](foe|room)=/.exec(location.search);if(k)l=["assets/brush/link.webp","assets/brush/glyph.webp","assets/brush/glyph2.webp",k[1]=="foe"?"assets/place/fort/1_sky.webp":"assets/mg/gate.webp"];else try{l=l.concat(JSON.parse(localStorage["doh.warm"]||"[]"))}catch(e){}for(var i=0;i<l.length&&i<8;i++){if(!/^assets\/[\w\/.-]+\.webp$/.test(l[i]))continue;var m=new Image;try{m.fetchPriority="low"}catch(e){}m.src=l[i]}try{if(!k&&!localStorage["doh.save.v1"])fetch("assets/brush/strokes.json",{priority:"low"})}catch(e){}try{document.fonts.load('16px "Demo Body"',"눌러서");document.fonts.load('16px "Frame Body"',"눌러서");document.fonts.load('40px "Demo Brush"',"역사속의 주사위")}catch(e){}}setTimeout(g,60)})()</script>
-<script src="app.js?v=086c6e9fcd"></script>
+<script src="app.js?v=f36c75d069"></script>
 </body>
 </html>

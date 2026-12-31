@@ -69,4 +69,4 @@
 
 .tl-q{display:grid;gap:9px}.tl-q b{font-weight:400}.tl-q label{display:block;font:400 22px/1.25 "Song Myung",serif}.tl-q textarea{display:block;box-sizing:border-box;width:100%;margin-top:3px;padding:8px 11px;border:0;box-shadow:inset 0 0 0 1.5px #140d09;background:#fffaf0;color:#2a1510;font:400 17px/1.45 "Gowun Batang",serif;resize:none;border-radius:0}.tl-s{margin:6px 0 8px!important;font-size:15px}.tl-f{padding:8px 13px;background:#e6dcc4;font-size:15px}.tl-f summary{font-weight:700;min-height:28px;cursor:pointer}.tl-f ul{margin:2px 0 4px;padding-left:18px}.tl-f li{line-height:1.5;word-break:keep-all}.tl-b{display:flex;gap:10px;margin-top:12px}.tl-b .btn{flex:1}.tl-m{margin:9px 0 0!important;font-size:15.5px;word-break:keep-all}
 .s-sheet:has(.tl-q){z-index:96!important}
-@media(max-height:700px){.tl-q textarea{height:44px;padding:6px 10px}.tl-q{gap:5px}.tl-q label{font-size:20px}.tl-s{margin:3px 0 5px!important}.tl-f{padding:5px 11px}}
+@media(max-height:700px){.tl-q label textarea{height:44px;padding:6px 10px}.tl-q{gap:5px}.tl-q label{font-size:20px}.tl-s{margin:3px 0 5px!important}.tl-f{padding:5px 11px}}
